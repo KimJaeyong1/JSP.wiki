@@ -1,13 +1,13 @@
 # 1. Servlet에서 세션 사용하는 방법
 <br>
 
-doGet, doPost 메서드의 HttpServletRequest 파라미터에 대해 getSession 메서드를 호출.
+doGet, doPost 메서드의 HttpServletRequest 파라미터에 대해 getSession 메서드를 호출
 
-getSession 메서드는 javax.servlet.http.HttpSession 타입의 객체를 리턴 하므로
+getSession 메서드는 javax.servlet.http.HttpSession 타입의 객체를 리턴 하므로 세션 객체를 생성해야 사용 가능
 
 <br>
 
-### 세션 생성
+### 세션 객체 생성 및 값 저장
 
 > HttpSession session = request.getSession();
 
@@ -17,19 +17,21 @@ getSession 메서드는 javax.servlet.http.HttpSession 타입의 객체를 리�
 
 <br>
 
-### 세션 정보
+### 세션 값 불러오기
 
 > HttpSession session = request.getSession();
 
 > String str = (String) session.getAttribute("ID");
 
- - 리턴 타입은 java.lang.Object이므로 데이터 본래의 타입으로 캐스트 연산을 해야 한다.
+ - 리턴 타입은 java.lang.Object이므로 데이터 본래의 타입으로 형변환을 해야 사용 가능
 
 <br>
 
-### 세션 종료
+### 세션 무효화
 
 > session.invalidate();
+> session.setMaxInactiveInterval(0);
+
 
 
 <br>
@@ -39,19 +41,19 @@ getSession 메서드는 javax.servlet.http.HttpSession 타입의 객체를 리�
 
 # 2. JSP에서 세션 사용하는 방법
 
-JSP 에서는 session 내장 변수를 사용하면 됨.
+JSP 에서는 session 내장 변수를 사용
 
-setAttribute, getAttribute, removeAttribute 메서드를 호출.
+setAttribute, getAttribute, removeAttribute 메서드를 호출
 
 <br>
 
-### 세션 생성
+### 세션 값 저장
 
 > session.setAttribute("ID", "abcd");
 
 <br>
 
-### 세션 정보
+### 세션 값 불러오기
 
 > session.getAttribute("ID");
 
@@ -67,6 +69,7 @@ setAttribute, getAttribute, removeAttribute 메서드를 호출.
 
 <br>
 
-### 세션 종료
+### 세션 무효화
 
 > session.invalidate();
+> > session.setMaxInactiveInterval(0);
