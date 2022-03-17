@@ -72,4 +72,4 @@ setAttribute, getAttribute, removeAttribute 메서드를 호출
 ### 세션 무효화
 
 > session.invalidate();
-> > session.setMaxInactiveInterval(0);
+> session.setMaxInactiveInterval(0);
