@@ -1,9 +1,9 @@
 # 1. Servlet에서 세션 사용하는 방법
 <br>
 
-doGet, doPost 메서드의 HttpServletRequest 파라미터에 대해 getSession 메서드를 호출
+doGet(), doPost() 메서드의 HttpServletRequest 파라미터에 대해 getSession() 메서드를 호출
 
-getSession 메서드는 javax.servlet.http.HttpSession 타입의 객체를 리턴 하므로 세션 객체를 생성해야 사용 가능
+getSession() 메서드는 javax.servlet.http.HttpSession 타입의 객체를 리턴 하므로 세션 객체를 생성해야 사용 가능
 
 <br>
 
