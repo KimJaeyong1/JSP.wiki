@@ -4,7 +4,6 @@
 doGet, doPost 메서드의 HttpServletRequest 파라미터에 대해 getSession 메서드를 호출.
 
 getSession 메서드는 javax.servlet.http.HttpSession 타입의 객체를 리턴 하므로
-***
 
 <br>
 
@@ -43,7 +42,6 @@ getSession 메서드는 javax.servlet.http.HttpSession 타입의 객체를 리�
 JSP 에서는 session 내장 변수를 사용하면 됨.
 
 setAttribute, getAttribute, removeAttribute 메서드를 호출.
-***
 
 <br>
 
