@@ -105,3 +105,52 @@ NOORDER - 사용안함<br>
 ### 시퀀스 삭제
 
 `DROP SEQUENCE 시퀀스명;`
+
+<br>
+
+## 오라클의 limit 구현
+
+1. 오라클에서 1번의 select 구문이 실행되면 해당구문에 자동으로 1row당 1개의 번호가 자동으로 생성된다.
+2. 자동생성번호의 필드명은 rownum 이다.
+
+ 
+
+
+
+    첫번째 : 10개 까지만 보여 주시오.
+
+      Mysql => select *
+
+                    from table_name
+
+                    limit 10;
+
+      Oracle => select *
+
+                     from ( select *
+
+                              from table_name
+
+                            )
+
+                     where rownum <= 10;
+
+ 
+
+    두번째 : 3번째 부터 5개만 보여주시오.
+
+      Mysql => select *
+
+                    from table_name
+
+                    limit 3, 5;
+
+      Oracle => select *
+
+                     from ( select *
+
+                              from table_name
+
+                            )
+
+                     where rownum >= 3 and rownum <= 8;
