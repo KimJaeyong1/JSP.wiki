@@ -21,6 +21,9 @@ CREATE TABLE - 테이블 생성 시스템 권한 부여<br>
 CREATE VIEW - 뷰 생성 시스템 권한 부여<br>
 CREATE SEQUENCE - 시퀀스 생성 시스템 권한 부여<br>
 
+`alter user 아이디 default tablespace users quota unlimited on users;`<br>
+* 테이블스페이스에 대한 권한
+
 ### 권한 제거
 
 `REVOKE 권한 ON 테이블명 FROM 아이디;`
