@@ -11,11 +11,14 @@
 
 ### 권한 부여
 
-`GRANT 권한 TO 아이디;`
+`GRANT connect, resource, dba TO 아이디;`
 <br>
 `GRANT 권한 ON 테이블명 TO 아이디;`
 
 > **권한**<br>
+COONNECT - DBMS에 접속하기 위한 기본적인 커넥트를 부여.<br>
+RESOURCE - 사용자가 table, view 혹은 index를 생성할 수 있도록 해주는 권한<br>
+DBA - 시스템 관리에 앞서 필요한 모든 권한<br>
 CREATE SESSION - 데이터베이스 접속 권한 부여<br>
 CREATE TABLE - 테이블 생성 시스템 권한 부여<br>
 CREATE VIEW - 뷰 생성 시스템 권한 부여<br>
